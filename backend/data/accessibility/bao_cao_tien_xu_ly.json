@@ -1,0 +1,47 @@
+{
+  "thoi_gian_chay": "2026-12-16T10:26:17.813978+00:00",
+  "he_toa_do_luu_tru": "EPSG:4326",
+  "he_toa_do_tinh_toan": "EPSG:32648",
+  "nguong_khu_trung_lap_m": 15.0,
+  "cac_lop": {
+    "phuong_xa": {
+      "truoc": 30,
+      "sau": 30,
+      "xoa_rong": 0,
+      "sua_loi_hinh_hoc": 0,
+      "tong_dien_tich_km2": 3354.82
+    },
+    "tram_sac_xe_dien": {
+      "truoc": 328,
+      "sau": 247,
+      "xoa_rong": 0,
+      "sua_loi_hinh_hoc": 0,
+      "xoa_trung_lap_khong_gian_15m": 59,
+      "xoa_ngoai_ranh_gioi_52_phuong": 22
+    },
+    "bai_do_xe": {
+      "truoc": 760,
+      "sau": 580,
+      "xoa_rong": 0,
+      "sua_loi_hinh_hoc": 0,
+      "xoa_trung_lap_khong_gian_15m": 20,
+      "xoa_ngoai_ranh_gioi_52_phuong": 160
+    },
+    "diem_nhu_cau_poi": {
+      "truoc": 600,
+      "sau": 549,
+      "xoa_rong": 0,
+      "sua_loi_hinh_hoc": 0,
+      "xoa_trung_lap_khong_gian_15m": 1,
+      "xoa_ngoai_ranh_gioi_52_phuong": 50
+    },
+    "mang_luoi_duong": {
+      "truoc": 5436,
+      "sau": 5436,
+      "xoa_rong": 0,
+      "sua_loi_hinh_hoc": 0,
+      "xoa_doan_nhieu_duoi_5m": 0,
+      "tong_chieu_dai_km": 920.68
+    }
+  }
+}
